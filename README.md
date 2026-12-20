@@ -57,6 +57,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** b
 | **[Lindy](https://lindy.ai/)** | AI-native personal assistant and workflow automation platform. | Starts at $49.99/mo | 400 credits/mo | ~$100M (Est.) |
 | **[MultiOn](https://multion.ai/)** | Agentic web browser automation for complex tasks across sites. | Starts at $20/mo | Limited trial (~20-50 credits) | $100M |
 | **[Skyvern](https://skyvern.com/)** | Browser-based AI automation for interacting with any website. | Starts at $29/mo | 1,000 credits/mo | $2.7M |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Freemium | Freemium | - |
 
 ### ⚡ Advanced & Specialized Platforms
 
